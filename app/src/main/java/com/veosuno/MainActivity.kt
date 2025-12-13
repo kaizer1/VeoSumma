@@ -78,7 +78,9 @@ class MainActivity : AppCompatActivity() {
         enableEdgeToEdge()
 
             setContentView(R.layout.activity_main)
-            WindowCompat.enableEdgeToEdge(window)
+         refSwipeLayout = findViewById<SwipeRefreshLayout>(R.id.swipe_refresh_layout)
+
+        WindowCompat.enableEdgeToEdge(window)
             webView = findViewById<WebView>(R.id.webView)
 
 
@@ -323,7 +325,7 @@ class MainActivity : AppCompatActivity() {
                     return true } }
 
             //}
-            refSwipeLayout = findViewById<SwipeRefreshLayout>(R.id.swipe_refresh_layout)
+                // refSwipeLayout = findViewById<SwipeRefreshLayout>(R.id.swipe_refresh_layout)
 
 
             refSwipeLayout.setOnRefreshListener {
