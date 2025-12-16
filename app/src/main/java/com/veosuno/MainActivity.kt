@@ -75,7 +75,12 @@ class MainActivity : AppCompatActivity() {
     @OptIn(UnstableApi::class)
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
+
+
+
+
+
+          enableEdgeToEdge()
 
             setContentView(R.layout.activity_main)
          refSwipeLayout = findViewById<SwipeRefreshLayout>(R.id.swipe_refresh_layout)
